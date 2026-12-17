@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 폐업 정리 진행판 — 점포철거비 지원금 계산 · 폐업 신고 기한 · 정산 서류 5종
+Sitemap: https://gidon0616.github.io/closure-kit/sitemap.xml
